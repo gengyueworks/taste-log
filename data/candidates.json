@@ -1,6 +1,78 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "host": "halaska.com",
+      "url": "https://halaska.com/?ref=minimal.gallery",
+      "title": "Halaska / Design studio for funded tech teams",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "netcraft.solutions",
+      "url": "https://netcraft.solutions/?ref=minimal.gallery",
+      "title": "Netcraft Solutions / Cybersecurity &amp; Network Architecture That Outsmarts Complexity",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "slowrat.com",
+      "url": "https://slowrat.com/?ref=minimal.gallery",
+      "title": "SLOWRAT • Brand Identity &amp; Web Design Studio in Prague",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "dada-montreal.ca",
+      "url": "https://www.dada-montreal.ca/?ref=minimal.gallery",
+      "title": "DADA 2026 | Événement design immersif à Montréal — 1 &amp; 2 oct.",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "mareksevcik.com",
+      "url": "https://www.mareksevcik.com/?ref=minimal.gallery",
+      "title": "Product &amp; Innovation Designer in Helsinki | Marek Ševčík",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "anekdotestudio.dk",
+      "url": "https://www.anekdotestudio.dk/?ref=minimal.gallery",
+      "title": "Anekdote Studio — Identity systems for growing brands",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "teriksandersstudio.com",
+      "url": "https://teriksandersstudio.com/?ref=minimal.gallery",
+      "title": "Teri Sanders | New York Visual Artist &amp; Portrait Painter",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
+    {
+      "host": "dontmatter.eu",
+      "url": "https://dontmatter.eu/?ref=minimal.gallery",
+      "title": "DontMatter | Web Design, Development &amp; Digital Marketing",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new"
+    },
     {
       "host": "pragenhatlen.com",
       "url": "https://www.pragenhatlen.com/",
