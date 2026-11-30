@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "host": "itsasidejob.com",
+      "url": "https://www.itsasidejob.com/?ref=minimal.gallery",
+      "title": "Sidejob | Creative Production Agency in Oslo",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "status": "new"
+    },
+    {
+      "host": "vibemedia.pl",
+      "url": "https://vibemedia.pl/?ref=minimal.gallery",
+      "title": "Marcin Borowski",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "status": "new"
+    },
     {
       "host": "halaska.com",
       "url": "https://halaska.com/?ref=minimal.gallery",
