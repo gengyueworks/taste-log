@@ -1,6 +1,42 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "host": "ratel.sh",
+      "url": "https://www.ratel.sh/",
+      "title": "Ratel — the self-improvement layer for AI agents",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "new"
+    },
+    {
+      "host": "geticonjar.com",
+      "url": "https://geticonjar.com/",
+      "title": "IconJar: the icon manager for Mac",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "new"
+    },
+    {
+      "host": "callmelord.com",
+      "url": "https://www.callmelord.com/?ref=minimal.gallery",
+      "title": "LORD | In-Depth Branding &amp; Digital",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "new"
+    },
+    {
+      "host": "theblackdial.com",
+      "url": "http://theblackdial.com/?ref=minimal.gallery",
+      "title": "The Black Dial · Product photography by Max Marele",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "new"
+    },
     {
       "host": "itsasidejob.com",
       "url": "https://www.itsasidejob.com/?ref=minimal.gallery",
