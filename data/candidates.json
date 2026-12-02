@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "host": "trustly.com",
+      "url": "https://www.trustly.com/",
+      "title": "Trustly - Accelerate Growth with our Pay by Bank Solutions",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "new"
+    },
+    {
+      "host": "mariona.agency",
+      "url": "https://mariona.agency/en/?ref=minimal.gallery",
+      "title": "Mediterranean design for brands and events | Mariona Agency",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "new"
+    },
+    {
+      "host": "julieshannon.com",
+      "url": "https://julieshannon.com/?ref=minimal.gallery",
+      "title": "Refine your content and inspire your people | Julie Shannon",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "new"
+    },
     {
       "host": "ratel.sh",
       "url": "https://www.ratel.sh/",
