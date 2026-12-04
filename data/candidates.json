@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "host": "shapesbyhydro.com",
+      "url": "https://www.shapesbyhydro.com/en/?ref=minimal.gallery",
+      "title": "Shapes by Hydro",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "new"
+    },
+    {
+      "host": "operaneon.com",
+      "url": "https://www.operaneon.com/?ref=minimal.gallery",
+      "title": "Opera Neon. This browser is built to act. | Opera Neon",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "new"
+    },
     {
       "host": "trustly.com",
       "url": "https://www.trustly.com/",
