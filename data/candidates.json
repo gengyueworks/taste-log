@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "host": "oblikworks.com",
+      "url": "https://oblikworks.com/?ref=minimal.gallery",
+      "title": "oblikworks | Architectural Visualization &amp; 3D Rendering Studio",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "new"
+    },
+    {
+      "host": "chambresdamis.be",
+      "url": "https://chambresdamis.be/?ref=minimal.gallery",
+      "title": "Chambres d&#039;Amis",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "new"
+    },
     {
       "host": "shapesbyhydro.com",
       "url": "https://www.shapesbyhydro.com/en/?ref=minimal.gallery",
