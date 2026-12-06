@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "host": "aitormurillo.com",
+      "url": "https://aitormurillo.com/?ref=minimal.gallery",
+      "title": "Aitor Murillo – Front-end developer in Barcelona",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "new"
+    },
     {
       "host": "oblikworks.com",
       "url": "https://oblikworks.com/?ref=minimal.gallery",
