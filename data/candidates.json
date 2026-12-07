@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "host": "mannadesign.net",
+      "url": "https://mannadesign.net/?ref=minimal.gallery",
+      "title": "Manna | Branding &amp; Web Design Agency, Donegal, Ireland",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "new"
+    },
+    {
+      "host": "leslie.world",
+      "url": "https://leslie.world/?ref=minimal.gallery",
+      "title": "LESLIE.WORLD",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "new"
+    },
     {
       "host": "aitormurillo.com",
       "url": "https://aitormurillo.com/?ref=minimal.gallery",
