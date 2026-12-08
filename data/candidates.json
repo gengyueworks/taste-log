@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "host": "animejs.com",
+      "url": "https://animejs.com/editor",
+      "title": "Editor | Anime.js | JavaScript Animation Engine",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "new"
+    },
+    {
+      "host": "lovably.com",
+      "url": "https://www.lovably.com/?ref=minimal.gallery",
+      "title": "Lovably: Brand Strategy &amp; Design, New York",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "new"
+    },
     {
       "host": "mannadesign.net",
       "url": "https://mannadesign.net/?ref=minimal.gallery",
