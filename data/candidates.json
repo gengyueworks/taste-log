@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "host": "baseten.co",
+      "url": "https://www.baseten.co/",
+      "title": "The platform for inference, training, and execution | Baseten",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "new"
+    },
+    {
+      "host": "burbia.studio",
+      "url": "https://burbia.studio/?ref=minimal.gallery",
+      "title": "Burbia",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "new"
+    },
     {
       "host": "animejs.com",
       "url": "https://animejs.com/editor",
