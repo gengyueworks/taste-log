@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "host": "niallhodsonphotography.com",
+      "url": "https://niallhodsonphotography.com/?ref=minimal.gallery",
+      "title": "Niall Hodson Photography | London",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "status": "new"
+    },
+    {
+      "host": "gaspardcourrier.com",
+      "url": "https://gaspardcourrier.com/?ref=minimal.gallery",
+      "title": "Gaspard Courrier - Motion Designer",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "status": "new"
+    },
     {
       "host": "baseten.co",
       "url": "https://www.baseten.co/",
