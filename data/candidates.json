@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "host": "brand.ai",
+      "url": "https://brand.ai/",
+      "title": "brand.ai | Brand infrastructure for enterprise teams",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
+    {
+      "host": "blond.cc",
+      "url": "https://www.blond.cc/?ref=minimal.gallery",
+      "title": "BLOND — Industrial Design and Product Design",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
+    {
+      "host": "unfiltrdstudio.com",
+      "url": "https://www.unfiltrdstudio.com/?ref=minimal.gallery",
+      "title": "Unfiltrd Studio | Film, Photo, Branding and Websites",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
     {
       "host": "niallhodsonphotography.com",
       "url": "https://niallhodsonphotography.com/?ref=minimal.gallery",
