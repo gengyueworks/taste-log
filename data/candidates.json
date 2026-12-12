@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "host": "candelaoffice.com",
+      "url": "https://candelaoffice.com/?ref=minimal.gallery",
+      "title": "Candela Office — Digital &amp; Creative Agency, Barcelona",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "host": "fieldunit.co",
+      "url": "https://fieldunit.co/?ref=minimal.gallery",
+      "title": "Field Unit",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
     {
       "host": "brand.ai",
       "url": "https://brand.ai/",
