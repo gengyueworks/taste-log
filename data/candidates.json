@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "host": "enroute.cc",
+      "url": "https://enroute.cc/?ref=minimal.gallery",
+      "title": "Cycling Apparel & Café in Kitsilano, Vancouver | enroute.cc",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "status": "new"
+    },
     {
       "host": "candelaoffice.com",
       "url": "https://candelaoffice.com/?ref=minimal.gallery",
