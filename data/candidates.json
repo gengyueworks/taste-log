@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "host": "corridoradvisors.com",
+      "url": "https://corridoradvisors.com/",
+      "title": "Corridor - The AI Native Benefits Brokerage",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "new"
+    },
+    {
+      "host": "beamroom.com",
+      "url": "https://beamroom.com/?ref=minimal.gallery",
+      "title": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "new"
+    },
+    {
+      "host": "francoisbach.com",
+      "url": "https://francoisbach.com/?ref=minimal.gallery",
+      "title": "Frank Bach — Design &amp; code",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "new"
+    },
     {
       "host": "enroute.cc",
       "url": "https://enroute.cc/?ref=minimal.gallery",
