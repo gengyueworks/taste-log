@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "host": "getquotient.ai",
+      "url": "https://www.getquotient.ai/",
+      "title": "Quotient | AI-Native Marketing Platform for B2B Teams",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "host": "cloud.umami.is",
+      "url": "https://cloud.umami.is",
+      "title": "Umami Cloud",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "host": "ryodgie.com",
+      "url": "https://ryodgie.com/?ref=minimal.gallery",
+      "title": "Ryodgie Barnatia — Designer &amp; Developer, Brand Identity, Websites &amp; E-commerce",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "host": "chrishalaska.com",
+      "url": "https://chrishalaska.com/?ref=minimal.gallery",
+      "title": "Chris Halaska | Product designer and owner",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "new"
+    },
     {
       "host": "corridoradvisors.com",
       "url": "https://corridoradvisors.com/",
