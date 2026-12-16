@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "host": "kaitamaki.com",
+      "url": "https://kaitamaki.com/?ref=minimal.gallery",
+      "title": "田巻 海 — 写真家 | Kai Tamaki, Photographer, Tokyo",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "new"
+    },
+    {
+      "host": "julierichoz.com",
+      "url": "https://julierichoz.com/?ref=minimal.gallery",
+      "title": "Julie Richoz",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "new"
+    },
     {
       "host": "getquotient.ai",
       "url": "https://www.getquotient.ai/",
