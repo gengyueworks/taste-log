@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "host": "teamtailor.com",
+      "url": "https://www.teamtailor.com/en-us/",
+      "title": "Teamtailor | For hiring people",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "new"
+    },
+    {
+      "host": "atmos.earth",
+      "url": "https://atmos.earth/?ref=minimal.gallery",
+      "title": "Atmos",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "new"
+    },
+    {
+      "host": "yanndo.com",
+      "url": "https://yanndo.com/?ref=minimal.gallery",
+      "title": "JUNGLE — Studio Yann Do",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "new"
+    },
     {
       "host": "kaitamaki.com",
       "url": "https://kaitamaki.com/?ref=minimal.gallery",
