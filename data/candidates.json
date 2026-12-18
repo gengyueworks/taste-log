@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "host": "drime.cloud",
+      "url": "https://drime.cloud/",
+      "title": "Drime: secure cloud storage hosted in Europe",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "new"
+    },
+    {
+      "host": "thatsjimmy.com",
+      "url": "https://www.thatsjimmy.com/?ref=minimal.gallery",
+      "title": "JIMMY",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "new"
+    },
+    {
+      "host": "nickfouquet.com",
+      "url": "https://nickfouquet.com/?ref=minimal.gallery",
+      "title": "Nick Fouquet",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "new"
+    },
     {
       "host": "teamtailor.com",
       "url": "https://www.teamtailor.com/en-us/",
