@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "host": "mathi.jp",
+      "url": "https://mathi.jp/?ref=minimal.gallery",
+      "title": "mathi - Web Creative Studio",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "new"
+    },
+    {
+      "host": "vaadigm.studio",
+      "url": "https://vaadigm.studio/?ref=minimal.gallery",
+      "title": "Vaadigm — Creative studio, Paris",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "new"
+    },
+    {
+      "host": "dmtrbrl.github.io",
+      "url": "https://dmtrbrl.github.io/discography/?ref=minimal.gallery",
+      "title": "Discography",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "new"
+    },
     {
       "host": "drime.cloud",
       "url": "https://drime.cloud/",
@@ -3580,36 +3607,6 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
       "status": "new"
-    },
-    {
-      "host": "go.streamlinehq.com",
-      "url": "https://go.streamlinehq.com/pixel-yellow",
-      "title": "",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "dead",
-      "reason": "HTTP 429"
-    },
-    {
-      "host": "extrafazant.nl",
-      "url": "https://www.extrafazant.nl/",
-      "title": "",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "dead",
-      "reason": "TimeoutError"
-    },
-    {
-      "host": "cartier.com",
-      "url": "https://www.cartier.com/en-fr/lechoeurdespierres",
-      "title": "",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "dead",
-      "reason": "HTTP 403"
     }
   ]
 }
