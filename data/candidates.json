@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "host": "pen.dev",
+      "url": "https://www.pen.dev/",
+      "title": "pen.dev - Claude and ChatGPT Design Canvas",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "host": "ploy.ai",
+      "url": "https://ploy.ai/",
+      "title": "AI Marketing Platform for Website Growth | Ploy",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "host": "tommu.services",
+      "url": "https://tommu.services/?ref=minimal.gallery",
+      "title": "Tom Mussak — Designer and Art Director",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "host": "filip.fyi",
+      "url": "https://filip.fyi/?ref=minimal.gallery",
+      "title": "Filip Zrnzević — Photographs",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "host": "marioalcala.com",
+      "url": "https://marioalcala.com/?ref=minimal.gallery",
+      "title": "Mario Alcalá | Director Creativo y Realizador Audiovisual",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
     {
       "host": "mathi.jp",
       "url": "https://mathi.jp/?ref=minimal.gallery",
@@ -3558,51 +3603,6 @@
       "host": "juliecate.com",
       "url": "https://www.juliecate.com",
       "title": "Julie Cate Christman",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "brik.space",
-      "url": "https://www.brik.space",
-      "title": "AI Design Tools Platform - Build, Design, Share | Brik",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "reddottours.com",
-      "url": "https://www.reddottours.com/",
-      "title": "Red Dot | Tailor-Made Holidays in Sri Lanka, India &amp; Maldives",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "studiomacaco.ch",
-      "url": "https://studiomacaco.ch",
-      "title": "Studio MACACO | Studio creativo ed esperienze interattive",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "thesugarcoatedcult.com",
-      "url": "https://thesugarcoatedcult.com/",
-      "title": "The Sugar Coated Cult | Objects for the unsolvable era",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "memoryquest.nl",
-      "url": "https://memoryquest.nl/en",
-      "title": "MemoryQuest | Arcade photo booth hire for your party",
       "source": "Awwwards · 提名",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
