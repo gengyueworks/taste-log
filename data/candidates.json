@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "host": "wayground.com",
+      "url": "https://wayground.com/",
+      "title": "",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "status": "new"
+    },
+    {
+      "host": "office-of-otto.com",
+      "url": "https://www.office-of-otto.com/?ref=minimal.gallery",
+      "title": "Office of Otto • Portfolio of Alexander Otto",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "status": "new"
+    },
+    {
+      "host": "lenorarigoni.co",
+      "url": "https://lenorarigoni.co/?ref=minimal.gallery",
+      "title": "Lenora Rigoni — Design Director",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "status": "new"
+    },
     {
       "host": "pen.dev",
       "url": "https://www.pen.dev/",
@@ -3576,33 +3603,6 @@
       "host": "atticusfinchclothing.com.au",
       "url": "https://atticusfinchclothing.com.au/",
       "title": "Atticus Finch Clothing Collingwood",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "planhat.com",
-      "url": "https://www.planhat.com/frontier",
-      "title": "Frontier by Planhat | Winning Post-Sales in the Agentic Era",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "quangdinh.im",
-      "url": "https://www.quangdinh.im/",
-      "title": "Better Call Quang",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "juliecate.com",
-      "url": "https://www.juliecate.com",
-      "title": "Julie Cate Christman",
       "source": "Awwwards · 提名",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
