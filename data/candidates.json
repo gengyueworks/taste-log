@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "host": "systrastudios.de",
+      "url": "https://systrastudios.de/en/?ref=minimal.gallery",
+      "title": "Design studio from Germany: web design, branding &amp; AI",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "ourlifeswork.com",
+      "url": "https://ourlifeswork.com/?ref=minimal.gallery",
+      "title": "Our Life&#39;s Work – Brand Identity &amp; Web Design Studio",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "tar.com",
+      "url": "https://www.tar.com/?ref=minimal.gallery",
+      "title": "TAR - Powering Abundance",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "dejiajetomobi.com",
+      "url": "https://www.dejiajetomobi.com/?ref=minimal.gallery",
+      "title": "Deji Ajetomobi — Designer",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "tacaloa.com",
+      "url": "https://www.tacaloa.com/?ref=minimal.gallery",
+      "title": "Tacaloa",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "hibrido.co",
+      "url": "https://www.hibrido.co/?ref=minimal.gallery",
+      "title": "Hibrido",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "host": "hanspellejart.dk",
+      "url": "https://hanspellejart.dk/?ref=minimal.gallery",
+      "title": "",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "dead",
+      "reason": "HTTP 454"
+    },
     {
       "host": "wayground.com",
       "url": "https://wayground.com/",
@@ -3541,69 +3605,6 @@
       "url": "https://dovvstudio.com/",
       "title": "Framer Web Design &amp; Development Studio | DOVV Studio",
       "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "ingrassiadaniel.it",
-      "url": "https://ingrassiadaniel.it/",
-      "title": "Daniel Ingrassia | Creative Frontend Developer",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "idealworks.com",
-      "url": "https://www.idealworks.com/",
-      "title": "Idealworks | Industrial Robotics Systems",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "openstatemusic.com",
-      "url": "https://openstatemusic.com",
-      "title": "Openstate_",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "surya-aditya.com",
-      "url": "https://surya-aditya.com/",
-      "title": "Surya Aditya — Web Developer",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "dialedcoffee.com",
-      "url": "https://www.dialedcoffee.com/",
-      "title": "Dialed Performance Cold Brew Coffee | Functional Caffeine",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "nagi.amsterdam",
-      "url": "https://www.nagi.amsterdam",
-      "title": "Nági by Isaac",
-      "source": "Awwwards · 提名",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "atticusfinchclothing.com.au",
-      "url": "https://atticusfinchclothing.com.au/",
-      "title": "Atticus Finch Clothing Collingwood",
-      "source": "Awwwards · 提名",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
       "status": "new"
