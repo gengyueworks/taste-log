@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "host": "unicorn.studio",
+      "url": "https://www.unicorn.studio/",
+      "title": "Unicorn Studio — Interactive Graphics &amp; Motion Design",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
+    {
+      "host": "sylvainmonchoce.com",
+      "url": "https://www.sylvainmonchoce.com/?ref=minimal.gallery",
+      "title": "Sylvain Monchocé — Multi-instrumentalist improviser",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
+    {
+      "host": "figaro.work",
+      "url": "https://figaro.work/?ref=minimal.gallery",
+      "title": "FIGARO — A 1-Stop Hub for Creativity, Sound &amp; Visual services",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
     {
       "host": "systrastudios.de",
       "url": "https://systrastudios.de/en/?ref=minimal.gallery",
@@ -3577,33 +3604,6 @@
       "host": "two26.studio",
       "url": "https://two26.studio/",
       "title": "Two26 Studio | Boutique Design Studio",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "righthemisphere.studio",
-      "url": "https://www.righthemisphere.studio/",
-      "title": "Right Hemisphere",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "jimo.ai",
-      "url": "https://jimo.ai/product/ai",
-      "title": "AI Agent for User Onboarding in SaaS | Jimo",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "dovvstudio.com",
-      "url": "https://dovvstudio.com/",
-      "title": "Framer Web Design &amp; Development Studio | DOVV Studio",
       "source": "Awwwards · 本周",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
