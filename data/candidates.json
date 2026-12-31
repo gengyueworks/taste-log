@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "host": "handled.nl",
+      "url": "https://handled.nl/en",
+      "title": "Handled - Your on- &amp; off-boarding simply handled",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
+    {
+      "host": "tryminmin.com",
+      "url": "https://www.tryminmin.com/",
+      "title": "Minmin: AI dictation and meeting notes for Mac and Windows",
+      "source": "SaaS Landing Page",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
+    {
+      "host": "new.life.com",
+      "url": "https://new.life.com/?ref=minimal.gallery",
+      "title": "LIFE Magazine",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
+    {
+      "host": "maximalestudio.com",
+      "url": "https://www.maximalestudio.com/?ref=minimal.gallery",
+      "title": "maximale",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
+    {
+      "host": "christophergillespie.co",
+      "url": "https://www.christophergillespie.co/?ref=minimal.gallery",
+      "title": "Christopher Gillespie — Designer &amp; Creative Director",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
+    {
+      "host": "permanentmaybe.com",
+      "url": "https://permanentmaybe.com/?ref=minimal.gallery",
+      "title": "Permanent Maybe",
+      "source": "Minimal Gallery",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "new"
+    },
     {
       "host": "unicorn.studio",
       "url": "https://www.unicorn.studio/",
@@ -3551,60 +3605,6 @@
       "url": "https://format.obys.agency/",
       "title": "FORMAT",
       "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "signal-a.studio",
-      "url": "https://signal-a.studio",
-      "title": "Signal-A Studio • Award–Winning Web Design &amp; Product Design Studio",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "belgradearbor.rs",
-      "url": "https://belgradearbor.rs/en",
-      "title": "Belgrade Arbor | Residential &amp; Business Complex in New Belgrade",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "pinterest.es",
-      "url": "https://www.pinterest.es/awwwards/",
-      "title": "",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "readymag.com",
-      "url": "https://readymag.com/?utm_source=awwwards&amp;utm_medium=partnership_banner&amp;utm_campaign=main&amp;utm_content=where_ideas_start_moving",
-      "title": "Readymag – the design tool for outstanding websites",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "huxleysaga.com",
-      "url": "https://www.huxleysaga.com/",
-      "title": "Huxley | Home",
-      "source": "Awwwards · 本周",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "two26.studio",
-      "url": "https://two26.studio/",
-      "title": "Two26 Studio | Boutique Design Studio",
-      "source": "Awwwards · 本周",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",
       "status": "new"
