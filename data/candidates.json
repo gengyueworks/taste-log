@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "host": "hubble-studios.xyz",
+      "url": "https://hubble-studios.xyz/?ref=minimal.gallery",
+      "title": "Hubble Studios — Independent design studio",
+      "source": "Minimal Gallery",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "new"
+    },
+    {
+      "host": "nelty.co",
+      "url": "https://nelty.co/?ref=minimal.gallery",
+      "title": "Nelty / Agence web à Bruxelles : sites et e-commerce",
+      "source": "Minimal Gallery",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "new"
+    },
+    {
+      "host": "readymag.com",
+      "url": "https://readymag.com/?utm_source=minimalgallery&#038;utm_medium=partnership_banner&#038;utm_campaign=main&#038;utm_content=readymag_website_builder",
+      "title": "Readymag – the design tool for outstanding websites",
+      "source": "Minimal Gallery",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "new"
+    },
     {
       "host": "handled.nl",
       "url": "https://handled.nl/en",
@@ -3577,33 +3604,6 @@
       "host": "esrbespoke.au",
       "url": "https://www.esrbespoke.au/",
       "title": "ESR",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "emotion-agency.com",
-      "url": "https://emotion-agency.com/",
-      "title": "Emotion Agency — Interfaces People Remember",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "ascension.pegassi.be",
-      "url": "https://ascension.pegassi.be/",
-      "title": "Ascension — Pegassi",
-      "source": "Awwwards · 每日精选",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "new"
-    },
-    {
-      "host": "format.obys.agency",
-      "url": "https://format.obys.agency/",
-      "title": "FORMAT",
       "source": "Awwwards · 每日精选",
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16",

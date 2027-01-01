@@ -1048,5 +1048,12 @@
     "name": "LoveFrom",
     "url": "https://www.lovefrom.com/",
     "category": "设计工作室"
+  },
+  {
+    "date": "2027-01-01",
+    "site_id": "milanote",
+    "name": "Milanote",
+    "url": "https://milanote.com/",
+    "category": "产品与工具界面"
   }
 ]
